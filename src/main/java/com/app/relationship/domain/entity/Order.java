@@ -1,6 +1,6 @@
 package com.app.relationship.domain.entity;
 
-import com.app.relationship.domain.id.OrderId;
+
 import jakarta.persistence.*;
 import lombok.*;
 

@@ -16,7 +16,6 @@ import java.io.Serializable;
 @AllArgsConstructor
 @EqualsAndHashCode
 public class OrderId implements Serializable {
-
     // 컬럼이름에 id를 붙이면 안 됨
     private Long member;
     private Long product;
